@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+Thumbs.db
+# Original datasets not included in the public repository
+data/raw/ois_daily/
+data/raw/ois_latest/
+data/raw/long-run.xlsx
+data/raw/market-participants-survey.xlsx
