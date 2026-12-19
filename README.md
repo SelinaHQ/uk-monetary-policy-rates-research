@@ -44,6 +44,6 @@ Create a virtual environment, run `pip install -r requirements.txt`, open `uk_ma
 ## Main limitations
 
 - Taylor Rule results depend on the assumed neutral rate and coefficients, and the forward-looking rule uses household expectations, which tend to run above inflation.
-- The HP-filter output gap is unreliable at the end of the sample and differs from the Bank of England's estimate of excess supply.
+- The HP-filter output gap is unreliable at the end of the sample and differs from the Bank of England's estimate of excess supply. Historical gaps are ex-post estimates from a two-sided filter fitted to the full sample.
 - OIS forwards include risk premia; swap pricing uses simplified annual payments and parallel curve shifts.
 - The Bank of England projection is conditioned on the market curve, so it is not independent evidence.
